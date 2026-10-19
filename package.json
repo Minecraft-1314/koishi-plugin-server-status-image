@@ -1,0 +1,42 @@
+{
+  "name": "koishi-plugin-server-status-image",
+  "version": "1.1.7",
+  "description": "Koishi 服务器状态图插件",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "source"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "koishi",
+    "koishi-plugin",
+    "server",
+    "status",
+    "system",
+    "info",
+    "performance",
+    "puppeteer"
+  ],
+  "author": "Minecraft-1314",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Minecraft-1314/koishi-plugin-server-status-image.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Minecraft-1314/koishi-plugin-server-status-image/issues"
+  },
+  "homepage": "https://github.com/Minecraft-1314/koishi-plugin-server-status-image#readme",
+  "peerDependencies": {
+    "koishi": "^4.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "koishi-plugin-puppeteer": "^3.9.0",
+    "typescript": "^5.7.2"
+  }
+}
