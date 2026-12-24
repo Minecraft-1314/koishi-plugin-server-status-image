@@ -1,6 +1,6 @@
 {
   "name": "koishi-plugin-server-status-image",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Koishi 服务器状态图插件",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
